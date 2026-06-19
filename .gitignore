@@ -1,0 +1,15 @@
+# Generated demo outputs
+build/*
+!build/.gitkeep
+
+# Locally generated keys
+keys/private/*
+keys/public/*
+!keys/private/.gitkeep
+!keys/public/.gitkeep
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

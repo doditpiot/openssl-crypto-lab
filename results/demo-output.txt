@@ -1,0 +1,19 @@
+OpenSSL detected: OpenSSL 3.x
+Generated sender key pair:
+  keys/private/sender_private.pem
+  keys/public/sender_public.pem
+Generated receiver key pair and certificate:
+  keys/private/receiver_private.pem
+  keys/public/receiver_public.pem
+  keys/public/receiver_certificate.pem
+SHA2-256(data/message.txt)= 2a889ae1798301928a98c425407c495ca2b4639599f46768720bdfe0b758578d
+SHA1(data/message.txt)= 8ee670a2ab872ce0c3fabcdc8fffe67401ca25f0
+Hash files written to build/hashes
+Signature verification: OK
+Tampered file verification: failed as expected
+Signature file written to build/signatures/message.sig
+Decryption check: OK
+Encrypted file: build/encrypted/message.enc
+Encrypted AES password: build/encrypted/aes_password.enc
+Decrypted file: build/decrypted/message.decrypted.txt
+Full demo completed. Check the build/ folder for generated files.
